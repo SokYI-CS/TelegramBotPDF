@@ -1,0 +1,4 @@
+python-telegram-bot==22.7
+python-dotenv==1.0.1
+pdf2image==1.17.0
+pillow==12.2.0
